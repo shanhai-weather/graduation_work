@@ -1,9 +1,3 @@
-## 画面遷移図
-
-Figma：https://www.figma.com/design/pwinfEQL2KiNzSvaZ8Fw9J/%E3%81%BB%E3%82%81%E3%81%BB%E3%82%81%E6%97%A5%E8%A8%98?node-id=0-1&p=f&t=S8teRcX4tm24dlIs-0
-
----
-
 ## 1. サービス概要
 
 - アプリ名：ほめほめ日記
@@ -313,3 +307,14 @@ ReactやNext.jsなどの新しい技術は、MVPでは採用せず、まずはRa
 本リリース後に、必要性や実装の難易度を確認したうえで、Reactなどの導入を検討する。
 また、実装を小さな機能単位に分け、分からない部分は調査や動作確認を行いながら進めることで、完成までのハードルを下げる。
 まずはアプリとして完成させることを第一に考え、必要な情報を調べながら段階的に実装を進める。
+
+---
+
+## 画面遷移図
+
+Figma：https://www.figma.com/design/pwinfEQL2KiNzSvaZ8Fw9J/%E3%81%BB%E3%82%81%E3%81%BB%E3%82%81%E6%97%A5%E8%A8%98?node-id=0-1&p=f&t=S8teRcX4tm24dlIs-0
+
+---
+
+## ER図
+[![Image from Gyazo](https://i.gyazo.com/5d1f212d2a6377ff4d1a8e8d20fa4322.png)](https://gyazo.com/5d1f212d2a6377ff4d1a8e8d20fa4322)
