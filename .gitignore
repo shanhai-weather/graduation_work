@@ -6,3 +6,7 @@
 # Ignore temporary files
 /tmp/*
 !/tmp/.keep
+# Ignore log files
+/log/*
+!/log/.keep
+
