@@ -8,3 +8,233 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+/* 全体 */
+
+/* 全体 */
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  color: #51483f;
+  background-color: #fbf8f2;
+  font-family: sans-serif;
+}
+
+/* ヘッダー */
+.header {
+  padding: 20px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #eee8df;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #6b594b;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ボタン */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.75;
+}
+
+.btn-sign-up {
+  color: #fff;
+  background-color: #e9a477;
+}
+
+.btn-login {
+  color: #806b59;
+  background-color: #f5eee5;
+}
+
+/* メイン */
+main {
+  flex: 1;
+}
+
+.top-page {
+  max-width: 960px;
+  min-height: 500px;
+  margin: 0 auto;
+  padding: 70px 24px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.page-title {
+  margin: 0 0 40px;
+  color: #6b594b;
+  font-size: 30px;
+}
+
+.service-introduction {
+  max-width: 760px;
+  min-height: 220px;
+  margin: 0 auto;
+  padding: 45px 35px;
+  box-sizing: border-box;
+  background-color: #fff;
+  border: 1px solid #f0e8dc;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(100, 80, 50, 0.06);
+}
+
+.service-introduction h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #b77b52;
+  font-size: 23px;
+}
+
+.service-introduction p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* フッター */
+.footer {
+  padding: 24px 40px;
+  background-color: #f3ede4;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  color: #8a7b6d;
+  font-size: 13px;
+}
+
+
+/* サービスの特徴 */
+.features {
+  margin-top: 65px;
+}
+
+.features-title {
+  margin-bottom: 30px;
+  color: #6b594b;
+  font-size: 24px;
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 30px 22px;
+  background-color: #fff;
+  border: 1px solid #f0e8dc;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(100, 80, 50, 0.05);
+}
+
+.feature-icon {
+  margin-bottom: 15px;
+  color: #d99568;
+  font-size: 30px;
+}
+
+.feature-card h3 {
+  margin: 0 0 15px;
+  color: #8c694f;
+  font-size: 17px;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #6f6257;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* スマートフォン対応 */
+@media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .header-nav {
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .top-page {
+    padding: 45px 20px;
+  }
+
+  .page-title {
+    font-size: 25px;
+  }
+
+  .service-introduction {
+    padding: 30px 22px;
+  }
+
+  .service-introduction h2 {
+    font-size: 20px;
+  }
+
+  .service-introduction p {
+    font-size: 14px;
+  }
+
+  .features {
+    margin-top: 45px;
+  }
+
+  .features-title {
+    font-size: 21px;
+  }
+
+  .features-list {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .feature-card {
+    padding: 25px 20px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+}
