@@ -1,1 +1,12 @@
 .env
+
+# Ignore key files for decrypting credentials and more.
+/config/*.key
+
+# Ignore temporary files
+/tmp/*
+!/tmp/.keep
+# Ignore log files
+/log/*
+!/log/.keep
+
