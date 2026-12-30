@@ -29,13 +29,24 @@
         <%= link_to "ほめほめ日記", root_path, class: "logo" %>
 
         <nav class="header-nav">
-          <%= link_to "新規登録", "/users/sign_up", class: "btn btn-sign-up" %>
-          <%= link_to "ログイン", "/users/sign_in", class: "btn btn-login" %>
+          <% if user_signed_in? %>
+            <span><%= current_user.name %> さん</span>
+            <%= button_to "ログアウト", destroy_user_session_path, method: :delete %>
+          <% else %>
+            <%= link_to "新規登録", new_user_registration_path, class: "btn btn-sign-up" %>
+            <%= link_to "ログイン", new_user_session_path, class: "btn btn-login" %>
+          <% end %>
         </nav>
       </div>
     </header>
 
     <main>
+      <% flash.each do |key, message| %>
+        <div class="flash <%= key %>">
+          <%= message %>
+        </div>
+      <% end %>
+
       <%= yield %>
     </main>
 
